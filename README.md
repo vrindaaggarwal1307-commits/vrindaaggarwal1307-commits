@@ -99,9 +99,10 @@ Created beginner-friendly JavaScript applications to strengthen DOM manipulation
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/yourusername
-* LinkedIn: Add your LinkedIn profile here
-
+* GitHub: https://github.com/vrindaaggarwal1307-commits/
+* LinkedIn: https://www.linkedin.com/in/vrinda-aggarwalofficial/
+* Leetcode: https://leetcode.com/u/vrindaaggarwal/
+* Codechef: https://www.codechef.com/users/vrinda_0896
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
